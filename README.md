@@ -97,7 +97,7 @@ AI-Powered-Intrusion-Detection-System/
 └── test_data.csv
 ⚙️ Installation & Setup
 Clone Repository
-git clone https://github.com/priyadharshini-1506/ai-powered-intrusion-detection-system.git
+git clone https://github.com/Manoj-jr007/AI-INTRUSION-DETECTION.git
 Navigate to Project Folder
 cd ai-powered-intrusion-detection-system
 Install Dependencies
@@ -141,4 +141,4 @@ B.E. Artificial Intelligence & Data Science Student
 🔗 Project Link
 GitHub Repository:
 
-https://github.com/priyadharshini-1506/ai-powered-intrusion-detection-system
+https://github.com/Manoj-jr007/AI-INTRUSION-DETECTION.git
